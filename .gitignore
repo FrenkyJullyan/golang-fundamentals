@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build directories
+bin/
+dist/
+
+# Go test binaries
+*.test
+
+# Environment files
+.env
+.env.*
